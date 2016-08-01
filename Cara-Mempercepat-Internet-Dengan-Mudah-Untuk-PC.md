@@ -12,7 +12,7 @@ VPN
 
 Sama seperti model ssh, namun hal ini jauh lebih efektif. Yang mana vpn merupakan virtual private network yang dimana komputer di pasangkan ip dan terhubung dengan server. Ini sama halnya anda menggunakan server sisi lain, namun anda mengaksesnya di komputer anda.
 
-![](http://minimalisrumahdesain.com/wp-content/uploads/2015/01/18-warna-lain-kursi-modular.jpg)
+![](http://edelman.edelman1.netdna-cdn.com/assets/uploads/2012/10/Connections-Index.jpg)
 
 Restart router
 

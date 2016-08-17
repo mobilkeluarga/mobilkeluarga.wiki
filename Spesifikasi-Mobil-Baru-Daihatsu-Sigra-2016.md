@@ -1,6 +1,6 @@
 Spesifikasi Mobil Baru Daihatsu Sigra 2016 - di penghujung tahun 2016 ini daihatsu selalu memberikan info menarik kepada anda yang ingin mendapatkan mobil hemat dengan harga murah. mobil murah yang di annti ini resmi hadir di indonesia sejak per agustus 2016 yang mana tepatnya di pasarkan ketika berlangsungnya kegiatan pameran giias yang di adakan di daerah bsd. Yang mana daihatsu ini sendiri selalu berusaha dalam menghadirkan mobil murah bagi anda yang ingin terjangkau hemat.
 
-![](http://carvaganza.com/wp-content/uploads/2016/07/Ini-Dia-Tampilan-Daihatsu-Sigra-Saudara-Kembar-Toyota-Calya.png)
+![](http://www.mobilmo.com/wp-content/uploads/2016/06/Harga-Daihatsu-Sigra-2016.jpg)
 
 Mobil daihatsu ini sendiri selalu berusaha dalam memberikan pengalamannya dalam mobil murah keluarga dan nasional indonesia. Mobil daihatsu yakni daihatsu sigra sangat cocok dengan permintaan apa yang di inginkan oleh masyarakat, yang mana mobil ini banyak mendapatkan tanggapan respon positif dari kalangan pecinta otomotif. Daihatsu ini hadir dengan body memangnjang sehingga dapat menampung 4-6/8 orang dalam sekali perjalanan.
 
